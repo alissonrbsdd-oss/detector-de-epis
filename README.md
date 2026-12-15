@@ -52,6 +52,11 @@ python detector_epis.py
 
 > Observação: o arquivo do modelo treinado (`best.pt`) não está neste repositório. É necessário usar um modelo YOLO treinado para reconhecer capacete, luvas, óculos e máscara.
 
+## Limitações
+
+- O detector depende do modelo treinado (`best.pt`): sem ele, o programa não roda, e a qualidade da detecção depende de quão bem o modelo foi treinado.
+- Este é um projeto de estudo, ainda em desenvolvimento. Ele não substitui a fiscalização de segurança do trabalho nem garante que todos os EPIs serão detectados em qualquer condição de luz, distância ou ângulo de câmera.
+
 ## Sobre o autor
 
 Projeto de Allysson, estudante de Engenharia de Software, buscando estágio em tecnologia / engenharia de software.
